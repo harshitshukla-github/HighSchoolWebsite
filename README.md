@@ -2,7 +2,7 @@
 
 A comprehensive web application designed to help high school students achieve academic success through smart study tools, AI-powered assistance, and productivity features.
 
-![StudyHub Banner](https://via.placeholder.com/800x200/4F46E5/white?text=StudyHub+-+Your+Path+to+Academic+Success)
+![StudyHub Banner](app/static/images/HighSchoolWebsite.png)
 
 ## ✨ Features
 
